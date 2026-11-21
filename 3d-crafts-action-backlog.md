@@ -125,12 +125,12 @@ To be planned in detail in the **Monday 16 Nov session**. Starting points:
 
 | # | Item | Who | Priority | Due |
 |---|---|---|---|---|
-| X1 | Set Christmas **order-by dates** (custom vs personalised) against Royal Mail's published last posting dates; publish on Etsy, website and GBP | Both | **P0** | Tue 17 Nov |
-| X2 | Pick the **Christmas hero products** (cards, ornaments, keyrings, gift sets) and the bulk offer (staff/club/team gifts) | Both | **P0** | Mon 16 Nov |
-| X3 | 2–3 new Christmas Etsy listings (EverBee research) + refresh photos/titles on existing gift listings | Both | **P0** | Sun 22 Nov |
-| X4 | Etsy Ads: shift budget to the Christmas listings that pay back | Both | **P0** | Mon 16 Nov |
+| X1 | ✅ Dates **decided 21 Nov**: custom design **Mon 7 Dec** · custom print from file **Fri 11 Dec** · personalised **Tue 15 Dec** · last-minute with Tracked 24 upgrade **Thu 17 Dec**; dispatch by Fri 18 Dec. ⏳ **Publish** on Etsy (announcement + processing times) and GBP | You | **P0** | publish Sun 22 Nov |
+| X2 | ✅ Picked 21 Nov: **3D printed ornament set** (4–6 multicolour designs, ~£12–20/set, reusable every year) + **bulk staff/team/club Christmas gifts** (10+ units, order by Mon 7 Dec). Cards and name ornaments not this year. | Both | done | 21 Nov |
+| X3 | Ornament set designed, sampled, photographed + 15 s video, **listed on Etsy**; bulk-gift Etsy listing with quantity pricing. Titles/tags use "gift for her / him / mum / dad" phrases (EverBee: ~6× less competition per search than broad terms) | You | **P0** | ornament set Wed 25 Nov · bulk listing Fri 27 Nov |
+| X4 | Etsy Ads: today pause listings with spend but no orders (keep the custom STL listing); add the ornament set at ~£2–3/day until Tue 15 Dec; ~£1/day after; stop Christmas ads after Thu 17 Dec; check every Monday | You | **P0** | Sat 21 Nov, then Mondays |
 | X5 | Christmas content: 5 videos/week (gift making, "order by" deadlines, bulk gift orders) | You | **P0** | weekly |
-| X6 | Business Christmas outreach: staff gifts, client gifts, team/club orders (bulk keeps the printer busy) | Me (draft) → You | **P0** | Fri 20 Nov |
+| X6 | Business Christmas outreach: message **10 local businesses and clubs** with the bulk gift offer (order by Mon 7 Dec) | Me (draft) → You | **P0** | Fri 27 Nov |
 | X7 | Capacity plan for December: printer hours vs order volume; printer #2 decision Fri 27 Nov; filament and plywood stock | Both | P1 | Fri 27 Nov |
 | X8 | Holiday hours + post-Christmas review requests | You | P1 | Sun 20 Dec |
 
